@@ -1,0 +1,10 @@
+# Expanded source bundle is kept locally; the original archives remain the immutable source.
+/source_data/unpacked/
+/source_data/manifest.csv
+
+# Local operator settings can contain role-play identifiers or contact details.
+/casework/local_profile.yml
+
+# Temporary build files.
+*.tmp
+*.part

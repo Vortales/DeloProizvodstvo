@@ -1,0 +1,9 @@
+# Данные сотрудника взяты из исходной ИНСТРУКЦИЯ.txt и должны использоваться только как игровые реквизиты.
+investigator:
+  name: "Marcus Nomad"
+  department: "Intelligence Branch"
+  department_code: "IB"
+  badge_or_id: "85028"
+  email: "ds@insideofdead"
+  source: "Работа по обращениям_part_001.zip / ИНСТРУКЦИЯ.txt"
+  confirmation_status: "provided; confirm only if changed"
