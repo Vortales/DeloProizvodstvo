@@ -16,6 +16,7 @@ from pathlib import Path, PurePosixPath
 from zipfile import BadZipFile, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
+ARCHIVES_DIR = ROOT / "source_data" / "archives"
 ARCHIVE_GLOB = "Работа по обращениям_part_*.zip"
 DESTINATION = ROOT / "source_data" / "unpacked"
 MANIFEST = ROOT / "source_data" / "manifest.csv"
@@ -42,9 +43,9 @@ def sha256_file(path: Path) -> str:
 
 
 def main() -> int:
-    archives = sorted(ROOT.glob(ARCHIVE_GLOB))
+    archives = sorted(ARCHIVES_DIR.glob(ARCHIVE_GLOB))
     if not archives:
-        print(f"No archives matching {ARCHIVE_GLOB!r} found in {ROOT}", file=sys.stderr)
+        print(f"No archives matching {ARCHIVE_GLOB!r} found in {ARCHIVES_DIR}", file=sys.stderr)
         return 2
 
     DESTINATION.mkdir(parents=True, exist_ok=True)

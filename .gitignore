@@ -5,6 +5,8 @@
 # Local operator settings can contain role-play identifiers or contact details.
 /casework/local_profile.yml
 
-# Temporary build files.
+# Python bytecode and temporary build files.
+__pycache__/
+*.py[cod]
 *.tmp
 *.part

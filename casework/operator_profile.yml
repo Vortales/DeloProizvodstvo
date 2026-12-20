@@ -5,5 +5,5 @@ investigator:
   department_code: "IB"
   badge_or_id: "85028"
   email: "ds@insideofdead"
-  source: "Работа по обращениям_part_001.zip / ИНСТРУКЦИЯ.txt"
+  source: "source_data/archives/Работа по обращениям_part_001.zip / ИНСТРУКЦИЯ.txt"
   confirmation_status: "provided; confirm only if changed"
