@@ -7,6 +7,7 @@
 
 # Python bytecode and temporary build files.
 __pycache__/
+.venv/
 *.py[cod]
 *.tmp
 *.part

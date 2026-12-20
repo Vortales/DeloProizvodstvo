@@ -25,7 +25,7 @@
 - `reference/` — нормализованный текст правовой базы, список источников и ограничения исходников.
 - `source_data/archives/` — исходные ZIP-файлы; `source_data/examples/` — PDF-образец. `source_data/unpacked/` — локальная распаковка, исключённая из Git из-за размера около 271 МБ.
 - `assets/branding/` — эмблема IB и исходный файл печати. Графический файл печати не подтверждает фактическое издание документа и не накладывается без соответствующего основания.
-- `scripts/` — безопасная распаковка архивов, экспорт DOCX в Markdown, поиск по OCR-тексту JSON (`search_ogp_sources.py`) и рендер PNG-вариантов запроса (`render_request_design_options.py`, нужна Pillow).
+- `scripts/` — безопасная распаковка архивов, экспорт DOCX в Markdown, поиск по OCR-тексту JSON (`search_ogp_sources.py`) и рендер единственного канонического запроса в PNG/PDF (`render_official_request.py`, требуется Pillow).
 
 ## Важные ограничения
 
